@@ -18,6 +18,6 @@
 
   <br />
 
-  <a href="https://hmoo1.straw.page">ѕтяαωραgє</a> • <a href="https://colormytree.me/2026/01KBASDKKEE5PHPSHKSYCYBGNR">ᥴ᥆ᥣ᥆r mᥡ 𝗍rᥱᥱ</a>
+  <a href="https://hmoo1.straw.page">ѕтяαωραgє</a> • <a href="https://colormytree.me/2026/01KBASDKKEE5PHPSHKSYCYBGNR">ᥴ᥆ᥣ᥆r mᥡ 𝗍rᥱᥱ</a> • <a href="https://pronouns.cc/@FestiveCarols">⍴rᥒs ⍴ᥲgᥱ</a>
 
 </div>
